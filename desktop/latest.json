@@ -1,11 +1,11 @@
 {
-  "version": "0.7.34",
-  "notes": "Bỏ tiện ích WSL bản thử nghiệm; tiện ích giờ chạy thành chương trình riêng",
-  "pub_date": "2026-11-29T15:43:51.418Z",
+  "version": "0.7.35",
+  "notes": "Màn Tiện ích trống gọn hơn, chữ giống app điện thoại",
+  "pub_date": "2026-11-29T16:22:41.560Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEVvTGdiNjJrUlF4VTkwdHMvSFkyakFSQVFrMHAwcnhFQWgvcFEwMDFzWU9YTGJTSzFCTWhyM3cyU3VVSFNMaG1sVTdhYjJhdG5BYTVWYVV5WENiQUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY3MDMxCWZpbGU6Q0NSZW1vdGVfMC43LjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQKMWt4QlZrQ3BFR0NFODlIamJLU3FibTREejRHQ3BsWVpMMzVOeWJ0eHo3MDl3WHNBemUyS21JRXJ5Y2FuSUdFMDh2MEUyNllDRW1SaEtnK1N6aERhRFE9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.34/CCRemote_0.7.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEtzdzd0SmYzRHZZTXQydzNteC9KQ0VGTGxrWHlKd0xVcTh2QVBabDZlUjhUQ3hTUE80ZmV1TXhRNkFnQklvSXNFbXRJQ0tyUjNMTXpETVNtUURlVmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5MzYxCWZpbGU6Q0NSZW1vdGVfMC43LjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUKM3VFVlhiaXF1M0Y0aC9xeC9heE1MK3ZWMGp3eHZpQnoweURtOUNwNTlPOTRzTENNTHR6dk5QbFVYdDJRWUllaDlQWVUzaS9qTk0wQ2c2SS9OZzN3QXc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.35/CCRemote_0.7.35_x64-setup.exe"
     }
   }
 }
