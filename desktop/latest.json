@@ -1,11 +1,11 @@
 {
-  "version": "0.7.31",
-  "notes": "Biểu tượng đang làm việc mới (khối loang); dòng Đang làm việc không còn bị khuất dưới đáy khi cuộc trò chuyện dài",
-  "pub_date": "2026-11-29T08:08:23.653Z",
+  "version": "0.7.32",
+  "notes": "Biểu tượng đang làm việc mới: phi tiêu xoay, giọt chạy dọc bốn nhánh",
+  "pub_date": "2026-11-29T08:35:03.409Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WExWd29jalpXeWdZMFplRUZuZ2dsbGlzK1I0K3RZeVdDMmNBcVRYTkFGUFhnNHJIdnhLWUVrRXFEaThsbllzdkVDNUJRalQwZjJoWDY4THBneFBZaUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM5NzAzCWZpbGU6Q0NSZW1vdGVfMC43LjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzEKeTF1ZGo1cDlud3VraFp1ZWtPcDVYUGhrQmNGblF3cXVtZmVGZ01SYmhPWVcxY1Z6UUlLV1NtTHp5Q3ZiQnNHWllmZUJNMGtLNGhnM0xIT2pqbGxDQUE9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.31/CCRemote_0.7.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WERsdFZlb1BzZnRVQkVhaGZVTzF1TzBEemdIRmJ6Q0NHTGdJSEhTa1EvbUZYMUN0S1lINCtJYTF3YjY4YTQvSzhFcisvZmlEMlphcms4bWFjQkgzSmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQxMzAzCWZpbGU6Q0NSZW1vdGVfMC43LjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzIKQmxTK21DYVd1cHI1clBFRFg4cUVDMUl5NFliNGZTQWprelN4eFRBajdMSlBrL3IrbkJ4L0tzK0REVnE5Q0I3MEN4OEtyN1pYQUxzSFgwajM0dnBEQnc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.32/CCRemote_0.7.32_x64-setup.exe"
     }
   }
 }
