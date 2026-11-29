@@ -1,11 +1,11 @@
 {
-  "version": "0.7.30",
-  "notes": "Chuyển backend sang ccremote-api.sup-squad.com (máy đã cài tự chuyển)",
-  "pub_date": "2026-11-26T14:23:07.880Z",
+  "version": "0.7.31",
+  "notes": "Biểu tượng đang làm việc mới (khối loang); dòng Đang làm việc không còn bị khuất dưới đáy khi cuộc trò chuyện dài",
+  "pub_date": "2026-11-29T08:08:23.653Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WExEN1FtbGk0UVRCN1BlWTVQR21Xc1phem5SMENVRitvblo5WlZwWHVsVzk5aE5CazBsa3JUSHJ5bEM4YnphN3lrNjhDd1BhVUQ4cnJBUDFlUHl3VFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzAyOTg3CWZpbGU6Q0NSZW1vdGVfMC43LjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAKWmpYNUhaYVVwZFZWajFNUTNVNlNXNkxPRGFQSy9yMEhzbFJIZEI0VE5RQjlWeWhOcUxFWVQ2SU53K1YwbjNLbzQyUTdhSXV5KzR0bnNQUzJwZjVzRGc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.30/CCRemote_0.7.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WExWd29jalpXeWdZMFplRUZuZ2dsbGlzK1I0K3RZeVdDMmNBcVRYTkFGUFhnNHJIdnhLWUVrRXFEaThsbllzdkVDNUJRalQwZjJoWDY4THBneFBZaUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM5NzAzCWZpbGU6Q0NSZW1vdGVfMC43LjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzEKeTF1ZGo1cDlud3VraFp1ZWtPcDVYUGhrQmNGblF3cXVtZmVGZ01SYmhPWVcxY1Z6UUlLV1NtTHp5Q3ZiQnNHWllmZUJNMGtLNGhnM0xIT2pqbGxDQUE9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.31/CCRemote_0.7.31_x64-setup.exe"
     }
   }
 }
