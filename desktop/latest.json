@@ -1,11 +1,11 @@
 {
-  "version": "0.7.35",
-  "notes": "Màn Tiện ích trống gọn hơn, chữ giống app điện thoại",
-  "pub_date": "2026-11-29T16:22:41.560Z",
+  "version": "0.7.36",
+  "notes": "Máy không tự ngủ khi tác nhân đang làm việc\nChat bị xóa trên điện thoại thì desktop thôi hiện nội dung cũ",
+  "pub_date": "2026-11-30T16:35:31.324Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEtzdzd0SmYzRHZZTXQydzNteC9KQ0VGTGxrWHlKd0xVcTh2QVBabDZlUjhUQ3hTUE80ZmV1TXhRNkFnQklvSXNFbXRJQ0tyUjNMTXpETVNtUURlVmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5MzYxCWZpbGU6Q0NSZW1vdGVfMC43LjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUKM3VFVlhiaXF1M0Y0aC9xeC9heE1MK3ZWMGp3eHZpQnoweURtOUNwNTlPOTRzTENNTHR6dk5QbFVYdDJRWUllaDlQWVUzaS9qTk0wQ2c2SS9OZzN3QXc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.35/CCRemote_0.7.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEloSUtoRHNUY3k4Snd0bzZKRGhlRElOdjNxUGZsN3F5cGpxSzRtK1YxWURFRXp4RGFMMFJBUVN1R3Q1RkZzbGYwUUdiV2QyV3BVNnJxRHB6M3IvelFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2NTMxCWZpbGU6Q0NSZW1vdGVfMC43LjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYKQU4wczVRQWxScUMxWkZESXlyOEI0cWJEd3Q0RnRRMUNod2lsYUEvNmR2UG9KQ1Z4YnU0ZFVxUllNYnVlMmsyc2xsVjZmbmp6ZjJ3OWNzci9qQ2pnQkE9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.36/CCRemote_0.7.36_x64-setup.exe"
     }
   }
 }
