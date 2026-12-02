@@ -1,11 +1,11 @@
 {
-  "version": "0.7.37",
-  "notes": "Xem diff từng tệp trong thẻ \"Thay đổi trong thư mục\"\nViệc song song: giao nhiều việc cùng lúc trên một repo (git worktree) rồi gộp lại",
-  "pub_date": "2026-12-02T07:22:19.917Z",
+  "version": "0.7.38",
+  "notes": "Sửa lỗi bản 0.7.37 mở ra chỉ thấy cửa sổ trống",
+  "pub_date": "2026-12-02T07:59:55.046Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WElRYWVJTUR6QnZpNU50SmhhWUxmQ3c0a0dubDZOTWtmdy9RNlBBUjEva0NhSHdJNW9nSFhuUjBtZ2JOSzZXa25SRDhtQmpmZXM2Y3RYSytRdkxGWUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk2MTM5CWZpbGU6Q0NSZW1vdGVfMC43LjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzcKWXNYZUNDSFJWMWsyY2pGL25rRlBlRFN0SFlKQlhyT0Y4b3B5OC80WVI5RXV1RC9tL0hNK3ZTR01GL1VsUys0VXRsUEw5SkNuOVRzTmNjeDFQaEh0Q1E9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.37/CCRemote_0.7.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WE9VQzlBWkJpT3diNFRsQlhGdGRJdG1DQ2t4QXJBdVNmRUpRZnZwTFF1WTF1VUJJREUwVUdlZFNtK1ZmUVdiSnZJWENBLzdxSEdrV3ZWeDRQTU5HRGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4Mzk0CWZpbGU6Q0NSZW1vdGVfMC43LjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgKNHp4b1F0alNoTXkvVDBIS2F2NjlST2xQQzhGWlNCVmVpVVIyZUpObWJUbFA4cFJrTTVHOHB2LzFwNXlhM1hsb1FHckhPSEd1SUppeHpXa3dyNUJWQXc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.38/CCRemote_0.7.38_x64-setup.exe"
     }
   }
 }
