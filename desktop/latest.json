@@ -1,11 +1,11 @@
 {
-  "version": "0.7.38",
-  "notes": "Sửa lỗi bản 0.7.37 mở ra chỉ thấy cửa sổ trống",
-  "pub_date": "2026-12-02T07:59:55.046Z",
+  "version": "0.7.39",
+  "notes": "Xem diff ngay khi mở dòng sửa tệp; nút việc song song cạnh thanh đường dẫn",
+  "pub_date": "2026-12-02T13:02:39.254Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WE9VQzlBWkJpT3diNFRsQlhGdGRJdG1DQ2t4QXJBdVNmRUpRZnZwTFF1WTF1VUJJREUwVUdlZFNtK1ZmUVdiSnZJWENBLzdxSEdrV3ZWeDRQTU5HRGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4Mzk0CWZpbGU6Q0NSZW1vdGVfMC43LjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgKNHp4b1F0alNoTXkvVDBIS2F2NjlST2xQQzhGWlNCVmVpVVIyZUpObWJUbFA4cFJrTTVHOHB2LzFwNXlhM1hsb1FHckhPSEd1SUppeHpXa3dyNUJWQXc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.38/CCRemote_0.7.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WE9veHFnN3JZUVFUU2xKUGdHZXhQY3E4MFkzb3A2MC9vVTVVUXlnWGc4cTk1V1J0ZHhwY0ZzTkliMzVHY092MllPVnl4UndpQWVSNHhRdC81OGh4SUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2NTU5CWZpbGU6Q0NSZW1vdGVfMC43LjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkKNCsvRERTSjF5QllsWFlTczlvSGxidTRBdEdxbmozelluKzhTNWJ0Mi9EaHV1NzBsdnU3N2JzRWs5OFlCWHNGNmN6TnZzeWEzdVRBSWN1aU9ZK1kxQ0E9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.39/CCRemote_0.7.39_x64-setup.exe"
     }
   }
 }
