@@ -1,11 +1,11 @@
 {
-  "version": "0.7.36",
-  "notes": "Máy không tự ngủ khi tác nhân đang làm việc\nChat bị xóa trên điện thoại thì desktop thôi hiện nội dung cũ",
-  "pub_date": "2026-11-30T16:35:31.324Z",
+  "version": "0.7.37",
+  "notes": "Xem diff từng tệp trong thẻ \"Thay đổi trong thư mục\"\nViệc song song: giao nhiều việc cùng lúc trên một repo (git worktree) rồi gộp lại",
+  "pub_date": "2026-12-02T07:22:19.917Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEloSUtoRHNUY3k4Snd0bzZKRGhlRElOdjNxUGZsN3F5cGpxSzRtK1YxWURFRXp4RGFMMFJBUVN1R3Q1RkZzbGYwUUdiV2QyV3BVNnJxRHB6M3IvelFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU2NTMxCWZpbGU6Q0NSZW1vdGVfMC43LjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYKQU4wczVRQWxScUMxWkZESXlyOEI0cWJEd3Q0RnRRMUNod2lsYUEvNmR2UG9KQ1Z4YnU0ZFVxUllNYnVlMmsyc2xsVjZmbmp6ZjJ3OWNzci9qQ2pnQkE9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.36/CCRemote_0.7.36_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WElRYWVJTUR6QnZpNU50SmhhWUxmQ3c0a0dubDZOTWtmdy9RNlBBUjEva0NhSHdJNW9nSFhuUjBtZ2JOSzZXa25SRDhtQmpmZXM2Y3RYSytRdkxGWUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk2MTM5CWZpbGU6Q0NSZW1vdGVfMC43LjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzcKWXNYZUNDSFJWMWsyY2pGL25rRlBlRFN0SFlKQlhyT0Y4b3B5OC80WVI5RXV1RC9tL0hNK3ZTR01GL1VsUys0VXRsUEw5SkNuOVRzTmNjeDFQaEh0Q1E9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.37/CCRemote_0.7.37_x64-setup.exe"
     }
   }
 }
