@@ -1,7 +1,7 @@
 {
-  "version_name": "1.5.51",
-  "version_code": 64,
-  "apk_url": "https://github.com/ccremote-download/ccremote-release/releases/download/android-v1.5.51/ccremote-1.5.51.apk",
-  "sha256": "d8d2b57699d0246c51dc2453f5459faddbc20aa568ce2d075c2f60979b5bc88b",
+  "version_name": "1.5.52",
+  "version_code": 65,
+  "apk_url": "https://github.com/ccremote-download/ccremote-release/releases/download/android-v1.5.52/ccremote-1.5.52.apk",
+  "sha256": "2f54f36206298c85c8a79c3b652e0b01794e74cdf9f128127ef63b03b4cd4ddb",
   "size": 65521776
 }
