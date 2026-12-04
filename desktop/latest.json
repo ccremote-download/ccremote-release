@@ -1,11 +1,11 @@
 {
-  "version": "0.7.39",
-  "notes": "Xem diff ngay khi mở dòng sửa tệp; nút việc song song cạnh thanh đường dẫn",
-  "pub_date": "2026-12-02T13:02:39.254Z",
+  "version": "0.7.40",
+  "notes": "Chọn mô hình, mức suy luận, chế độ xong là tự đóng; mức suy luận chọn trong cửa sổ con; thêm nút gửi lại tin nhắn",
+  "pub_date": "2026-12-04T06:47:55.746Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WE9veHFnN3JZUVFUU2xKUGdHZXhQY3E4MFkzb3A2MC9vVTVVUXlnWGc4cTk1V1J0ZHhwY0ZzTkliMzVHY092MllPVnl4UndpQWVSNHhRdC81OGh4SUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2NTU5CWZpbGU6Q0NSZW1vdGVfMC43LjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkKNCsvRERTSjF5QllsWFlTczlvSGxidTRBdEdxbmozelluKzhTNWJ0Mi9EaHV1NzBsdnU3N2JzRWs5OFlCWHNGNmN6TnZzeWEzdVRBSWN1aU9ZK1kxQ0E9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.39/CCRemote_0.7.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEFJVDVvUHFzZk9Tb2RPRlUwMk9UeTJNTFQ4MjNpTzBBanNHVW9QUE9JbmRaQWtNWnU5VHRKcmx1clo0S3Z1Rmc1ZjMySUxyZzFBcUE5YkRtcEJKL1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY2ODc1CWZpbGU6Q0NSZW1vdGVfMC43LjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDAKM2xZMWdJcmlyN1ZDMmxPZGRmMDNVL2lxSENqVjZUNk1zVVZHdW5CbUdZeVhoNkhUaGRqUzJjQTlBTDFPWkFLMXFrVkpqVFUwTlNiQ05pcSs5MHQ0Qmc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.40/CCRemote_0.7.40_x64-setup.exe"
     }
   }
 }
