@@ -1,11 +1,11 @@
 {
-  "version": "0.7.40",
-  "notes": "Chọn mô hình, mức suy luận, chế độ xong là tự đóng; mức suy luận chọn trong cửa sổ con; thêm nút gửi lại tin nhắn",
-  "pub_date": "2026-12-04T06:47:55.746Z",
+  "version": "0.7.41",
+  "notes": "Mức suy luận quay lại thanh kéo có nấc; thả chuột ở mức mới là bảng chọn tự đóng",
+  "pub_date": "2026-12-04T11:18:13.140Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEFJVDVvUHFzZk9Tb2RPRlUwMk9UeTJNTFQ4MjNpTzBBanNHVW9QUE9JbmRaQWtNWnU5VHRKcmx1clo0S3Z1Rmc1ZjMySUxyZzFBcUE5YkRtcEJKL1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY2ODc1CWZpbGU6Q0NSZW1vdGVfMC43LjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDAKM2xZMWdJcmlyN1ZDMmxPZGRmMDNVL2lxSENqVjZUNk1zVVZHdW5CbUdZeVhoNkhUaGRqUzJjQTlBTDFPWkFLMXFrVkpqVFUwTlNiQ05pcSs5MHQ0Qmc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.40/CCRemote_0.7.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WElDdytQVlRyQ3RFbkZmZHR1Sm5QUjE1VXlmdVRCT3JtNXhURE50dFBtNTlEall1WlNnRGdSMzdsZ2xsRHhra3hvMlBIZzF0RlU0czdBYXh2Z1BQU2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzMDkyCWZpbGU6Q0NSZW1vdGVfMC43LjQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDEKZFk1cFdGbk13S0Z5NkxkeUxoZURQQ0lqUnRCaTdnZDh6NEp4TzJaNlpvaitUVnh6MndLL2oxSU9TSXZRaU92VW0wYWdXb1M4NUd0QlNiWHN1QnJCQVE9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.41/CCRemote_0.7.41_x64-setup.exe"
     }
   }
 }
