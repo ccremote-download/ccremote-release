@@ -1,11 +1,11 @@
 {
-  "version": "0.7.42",
-  "notes": "CCRemote chỉ còn một tiến trình: dịch vụ nền chạy ngay trong ứng dụng",
-  "pub_date": "2026-12-05T15:27:55.854Z",
+  "version": "0.7.43",
+  "notes": "Bấm Dừng là tác nhân dừng ngay, không hỏi lại",
+  "pub_date": "2026-12-06T17:01:47.716Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEpmbmVlVHVIaFQ2cVZNQmJkU0xGVVcweDFLcUhhbkM3MXoyRWFraTFhZHpMSnh0SG9RVDRmZVY0dGswUHZUWi9vTTZkZWRUdEo2UDM2VEFWbmwzbHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg0NDc1CWZpbGU6Q0NSZW1vdGVfMC43LjQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDIKRE8rbDBRR2pMYzI2VVpjUmFxRW9UZlBCM3hkcnhCQldXQkhQb2FXK2pJVWVzTnp4UlFSamhQRWk4eEQyaVVJR3E2TjErZDk4aDlCNGJQdkRLcVVZQWc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.42/CCRemote_0.7.42_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WExLU3hZUjdSaGRSYVpQTG9Tc0tWS3A1SkFCbzRid2ozQnRNY2xpREFqNWZUc0lQTkVNRzRLOExndDkyME5ib0JSb09QVEMrSTFXdW44MUV2S0gyU3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc2NTA3CWZpbGU6Q0NSZW1vdGVfMC43LjQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDMKZzJpYU16WFhpc3Z6dXZqM0RoQ1NuRkVBSHI0elh1TUVWMHZ0RmpDaklKSEhNQXFvUjJVeTBqWHl4OUVqRVVXcnlDbEVwZUlnT3FoWFZZZEd1QjdmQmc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.43/CCRemote_0.7.43_x64-setup.exe"
     }
   }
 }
