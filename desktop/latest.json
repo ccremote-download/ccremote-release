@@ -1,11 +1,11 @@
 {
-  "version": "0.7.46",
+  "version": "0.7.47",
   "notes": "Dọn code bên trong, không đổi tính năng",
-  "pub_date": "2026-12-08T12:43:39.170Z",
+  "pub_date": "2026-12-08T13:31:53.499Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEF0NHpndFZONk53MXc0ZVRQd1lYbmdLay9LbDB6emJnTk0zMlNNWTBvT1AydG5lempQMmIveFZyM0xrM2tqOUdBVEJJbksrekk1SWJ6aksrOFc5VmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMzODE4CWZpbGU6Q0NSZW1vdGVfMC43LjQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDYKb1c0S01GTlZrdEdBYW8yY3h2V3FFcDhqNVdubHFLQzA5TkQ3TFlhU1FCK1BqdkdSK01POC9SR0Yxdyt2b2w1MmNvT240aFJmWjNPQW5aSlh2TTgvQlE9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.46/CCRemote_0.7.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEJ2cTZKTlVHM3ErcTJtcGhna3cxS2ZXWXMwUkFsa0x5eEhOcEl6VGNUZmc1U0FWelpkVTV6cFNwbzVhaGlZcEtQVmxnNmZPR2J2S09SakpCanREQXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM2NzEzCWZpbGU6Q0NSZW1vdGVfMC43LjQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDcKUGQxcTIwZkp4Qm9pd3ZQbCtuUFBtMUtzU0NkNTlvVkZWNyttL3hranFyb2x1Y3hRbHJDb1E1R2tKbHNUYVQ2S21WL0Z1UjEvVHVnVFFxdENyTko4Qmc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.47/CCRemote_0.7.47_x64-setup.exe"
     }
   }
 }
