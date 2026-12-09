@@ -1,11 +1,11 @@
 {
-  "version": "0.7.50",
-  "notes": "Trang mức suy luận và chế độ trong bảng chọn mô hình cao vừa nội dung, không còn khoảng trống lớn bên dưới.",
-  "pub_date": "2026-12-09T11:22:29.369Z",
+  "version": "0.7.51",
+  "notes": "Dọn code: picker mô hình (vòng xoay đang tải chỉ khi danh sách trống), vòng hỏi tiến độ cài CLI dùng chung",
+  "pub_date": "2026-12-09T11:53:35.924Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEFvUmN2dEpTRStJdU1QK2pybGM1M1FFSGVXRjdITCtZSjNiKy8zUURydTRHd0xYZUFWZnprSmVGditaQk0vL2VnSnZ2aFlUbUlZU3lHU3hSZjB5UXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE1MzQ5CWZpbGU6Q0NSZW1vdGVfMC43LjUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTAKTDVpZzRBVUwxeGJRbWZJTDlWaUwrNzFKbmIwdHNScTJYUTNPRkxGZ1d4SWpYYXYxV2VERjJRVVYxZVE2TWRvd2FOK0tqWE9pdmhOWUY5YnlPYjdnQ2c9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.50/CCRemote_0.7.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEZwTXBFZStXaTJrWHQ5TGMwMkcwdFRvZ2EyTm1tanNzcU5aLzN6TXkzZmxDVm1FcHhSQkY0emR2NnEzSVdHT01tcU1FZkFraGFQbCtwMHp3a1NUZHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE3MjE1CWZpbGU6Q0NSZW1vdGVfMC43LjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTEKeUo3eTFNMTc0ZnFvbzg2aHhIU1liSHcvcTYzRFVjUStnWDk2QWdURGFGSE5TNThGYTUwd1Y2VWVUWUhhZ1hpcWhKZ2Q4clRVMGlGL1ZRVmozQ1lyRGc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.51/CCRemote_0.7.51_x64-setup.exe"
     }
   }
 }
