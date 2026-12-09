@@ -1,11 +1,11 @@
 {
-  "version": "0.7.49",
-  "notes": "Mức suy luận và chế độ chọn ở trang riêng trong bảng chọn mô hình, giống ứng dụng điện thoại.",
-  "pub_date": "2026-12-09T06:08:35.628Z",
+  "version": "0.7.50",
+  "notes": "Trang mức suy luận và chế độ trong bảng chọn mô hình cao vừa nội dung, không còn khoảng trống lớn bên dưới.",
+  "pub_date": "2026-12-09T11:22:29.369Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEVCYk1CKzZRWFFQcnRLNkk4cU84U1pDaCtKV2ROVnJhVDgrY2oyamp6elpXMFRPakU1MVRqOUNJdW92cE5oQllEM3BESWRVblEwdnFEb1FwaTdpRmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk2NTE1CWZpbGU6Q0NSZW1vdGVfMC43LjQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDkKeE1ESXVnY2h3UmlYK2QzQ2w3cVcyZ1YrQ1V6SG9SY2dBT2pZQkVUVlJURGkvQ2Z3TUVCdWJNUXpVcVoxM0tnZEJSZGdxa2VOVFJTaVkyN0hTdWp3QUE9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.49/CCRemote_0.7.49_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEFvUmN2dEpTRStJdU1QK2pybGM1M1FFSGVXRjdITCtZSjNiKy8zUURydTRHd0xYZUFWZnprSmVGditaQk0vL2VnSnZ2aFlUbUlZU3lHU3hSZjB5UXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE1MzQ5CWZpbGU6Q0NSZW1vdGVfMC43LjUwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTAKTDVpZzRBVUwxeGJRbWZJTDlWaUwrNzFKbmIwdHNScTJYUTNPRkxGZ1d4SWpYYXYxV2VERjJRVVYxZVE2TWRvd2FOK0tqWE9pdmhOWUY5YnlPYjdnQ2c9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.50/CCRemote_0.7.50_x64-setup.exe"
     }
   }
 }
