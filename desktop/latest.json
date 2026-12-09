@@ -1,11 +1,11 @@
 {
-  "version": "0.7.48",
-  "notes": "Danh sách mô hình Claude Code như VS Code; chế độ gộp vào nút mô hình; bỏ lựa chọn Mặc định; nút cập nhật Claude Code / Codex khi có bản mới; máy chỉ có một kết nối thì tự dùng nó.",
-  "pub_date": "2026-12-08T15:10:45.604Z",
+  "version": "0.7.49",
+  "notes": "Mức suy luận và chế độ chọn ở trang riêng trong bảng chọn mô hình, giống ứng dụng điện thoại.",
+  "pub_date": "2026-12-09T06:08:35.628Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEk0RGhYcW0za0YwZ2JEdjA4RjZObVMwcTZXUEkxYmYzc0JOWUNLUkFpOFRxNFowSEIrNnFiNmN2ZDVndEhaOWlWUVdCb0E4MWZ3aDl0Ly8yTC9Cd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyNjQ1CWZpbGU6Q0NSZW1vdGVfMC43LjQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDgKR2lGVnJrLytOUkFScXJNK201cVRLWWlqeXRSeVE5RE1rbFI5TFAvMGhQcG9IeUQ4ak9DdktaS0h6MW5XMHNRWW9CZ1dHeWd0Mm1NVlg3OVRjdmFjRHc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.48/CCRemote_0.7.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEVCYk1CKzZRWFFQcnRLNkk4cU84U1pDaCtKV2ROVnJhVDgrY2oyamp6elpXMFRPakU1MVRqOUNJdW92cE5oQllEM3BESWRVblEwdnFEb1FwaTdpRmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk2NTE1CWZpbGU6Q0NSZW1vdGVfMC43LjQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDkKeE1ESXVnY2h3UmlYK2QzQ2w3cVcyZ1YrQ1V6SG9SY2dBT2pZQkVUVlJURGkvQ2Z3TUVCdWJNUXpVcVoxM0tnZEJSZGdxa2VOVFJTaVkyN0hTdWp3QUE9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.49/CCRemote_0.7.49_x64-setup.exe"
     }
   }
 }
