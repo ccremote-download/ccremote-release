@@ -1,11 +1,11 @@
 {
-  "version": "0.7.54",
-  "notes": "Thông báo hiện ngay trên ô soạn tin, không còn đè lên khung chat",
-  "pub_date": "2026-12-10T11:19:03.412Z",
+  "version": "0.7.55",
+  "notes": "Thanh đường dẫn có chuyển động khi hiện và tắt \"Đã sao chép\"; dọn code bên trong.",
+  "pub_date": "2026-12-10T12:59:21.616Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WE12ZGJIenVYZEMzK0x5aWtsenlBQ3c4NERRYkV4UW5tQ0dBUGVYSmh5cmQwZE5XcEdqU3NYNVp3MHg2VTF1Y1dMRnh3WHBvMlFjbFZ5dnJoeStsM3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAxNTQzCWZpbGU6Q0NSZW1vdGVfMC43LjU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTQKeWJ6RjFsNXFETHk1dmhHV1RiZ0huVWljNmtYZXhvZEN5a2FnMHIzU3Q0MnhEaUdFTmlsTFl6OGxsOVZFTlJjbTg4dElpTkRnYUU2TFZCcDhPcDUyQ3c9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.54/CCRemote_0.7.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WE8ybnhJQkc0eTVteUtKbVE5dW1rY0JMcHNBZ3JrYUhLSmcwaWxsOEVDY21GWDFCRGkySng5NlVwVGE3dzY0bVdXWkpqT2RZZjI0ZmVBZEU1UFgvRncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA3NTYxCWZpbGU6Q0NSZW1vdGVfMC43LjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTUKcERicGd4TDA1SitNMStja2VMbE1vaFRVd0NsWFpJcVRMeWpocGpEaU8zQlVZeThNdG9mbXNZbDJZa1R5OU8vdkwvZ0x5NWgvV09CWkRzNG5ISEFtQkE9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.55/CCRemote_0.7.55_x64-setup.exe"
     }
   }
 }
