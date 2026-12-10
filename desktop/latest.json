@@ -1,11 +1,11 @@
 {
-  "version": "0.7.51",
-  "notes": "Dọn code: picker mô hình (vòng xoay đang tải chỉ khi danh sách trống), vòng hỏi tiến độ cài CLI dùng chung",
-  "pub_date": "2026-12-09T11:53:35.924Z",
+  "version": "0.7.52",
+  "notes": "Dọn code: bỏ dependency Rust không dùng, quyền log giao diện không dùng và icon Microsoft Store",
+  "pub_date": "2026-12-10T05:42:17.360Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEZwTXBFZStXaTJrWHQ5TGMwMkcwdFRvZ2EyTm1tanNzcU5aLzN6TXkzZmxDVm1FcHhSQkY0emR2NnEzSVdHT01tcU1FZkFraGFQbCtwMHp3a1NUZHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE3MjE1CWZpbGU6Q0NSZW1vdGVfMC43LjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTEKeUo3eTFNMTc0ZnFvbzg2aHhIU1liSHcvcTYzRFVjUStnWDk2QWdURGFGSE5TNThGYTUwd1Y2VWVUWUhhZ1hpcWhKZ2Q4clRVMGlGL1ZRVmozQ1lyRGc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.51/CCRemote_0.7.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEhpc3VZQVNXWUhJeHRjQzAvN3NxMDJka0I3WXYxQTJDVktQSnhyL01WcjNXTXo5SGw0ZERwSHArN1R1T1B3MWZjQTMvTzFtNW1GUUl1NUI3R1Rnd3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgxMzM3CWZpbGU6Q0NSZW1vdGVfMC43LjUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTIKNGxKWGVVQXlWMDlUOEFmeWFhd3VuSXFLVTRHY0VBclU1ODA1ZkpMWlczYzdUb2xPVXZadkJpblZycUt6U3ZCSHpVWDBicnlEVUVDbWc0WVpDdFpzQnc9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.52/CCRemote_0.7.52_x64-setup.exe"
     }
   }
 }
