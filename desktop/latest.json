@@ -1,11 +1,11 @@
 {
-  "version": "0.7.57",
-  "notes": "Gợi ý tin nhắn gửi tiếp: hiện mờ trong ô soạn tin, bấm Tab để điền (khi tác nhân Claude Code có gợi ý).",
-  "pub_date": "2026-12-12T07:23:40.879Z",
+  "version": "0.7.58",
+  "notes": "Dọn code bên trong: hộp xác nhận, tin gợi ý gửi tiếp, chỗ đang đọc. Không đổi tính năng.",
+  "pub_date": "2026-12-12T11:45:43.085Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEZXQ3QrajVlTDZIZzdiYTdndDVQNUYrb05jVEcwdGxzenRQSWwwTDlsVTh1YjViM1pKdlk1M2RhNVRCVmZIbHJtcHYrcVNhYktDbVkzRWN0MUQ5U3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYwMjIwCWZpbGU6Q0NSZW1vdGVfMC43LjU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTcKU2paTlNna09ZNG9YZ3lIT3JpWmhtaXppdk5BWUhSMklVZWEzeDJDRE9CZ2hFUHFFTzErTHk3S0RaM2dmVEZlaU8zOFl6RTAveEIzcnVPSW9lLzdvQVE9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.57/CCRemote_0.7.57_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEUwN2ZOTkhiaitZU2p2NkpLRU9jUjZzbUVqK2tacEtuSHNHaVA2eW9YZW1vR3RocTE5OWp5TldjdnBXMzNBeXF4RW5YZ2txc0I1dC9OSW1iNHFIRlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc1OTQyCWZpbGU6Q0NSZW1vdGVfMC43LjU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTgKWUZScG9BbnZEb29MRE5BT2R0cSszSkdOdzRSZzgvTml1YWh1Q2xRRUVxYjhOVDZaQzlrQzRyVE1KemFGK1ZFcWlDd1Y3ckJEWlljam0xeC9PNStKQ1E9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.58/CCRemote_0.7.58_x64-setup.exe"
     }
   }
 }
