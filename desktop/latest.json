@@ -1,11 +1,11 @@
 {
-  "version": "0.7.56",
-  "notes": "Hiện vòng chờ khi xóa chat, gỡ kết nối tác nhân, thu hồi thiết bị, đăng xuất; mở lại cuộc trò chuyện về đúng chỗ đang đọc.",
-  "pub_date": "2026-12-11T16:50:49.594Z",
+  "version": "0.7.57",
+  "notes": "Gợi ý tin nhắn gửi tiếp: hiện mờ trong ô soạn tin, bấm Tab để điền (khi tác nhân Claude Code có gợi ý).",
+  "pub_date": "2026-12-12T07:23:40.879Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEVBOWl3ZDJiOUFySFFVYnkyaVdJU3JlYzczM3o4em9PdEREYkc2dzh0UmE4ejR2akt2SkNMTGlIQkJOc05mdytnc3ZJeGpvODlnWm1zckxBZ0E5eWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA3ODQ5CWZpbGU6Q0NSZW1vdGVfMC43LjU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTYKZFM2Yk93ZXBia0tDa2VJdGtEdzJMaEdia0tqWTlxZVJ2U0xmTkNwU0YzN1hDSGZFeVNWdGIwclpUR3YxMmdFaVozckNxakZUZENGdmtPSm81bUdCQmc9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.56/CCRemote_0.7.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEZXQ3QrajVlTDZIZzdiYTdndDVQNUYrb05jVEcwdGxzenRQSWwwTDlsVTh1YjViM1pKdlk1M2RhNVRCVmZIbHJtcHYrcVNhYktDbVkzRWN0MUQ5U3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYwMjIwCWZpbGU6Q0NSZW1vdGVfMC43LjU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTcKU2paTlNna09ZNG9YZ3lIT3JpWmhtaXppdk5BWUhSMklVZWEzeDJDRE9CZ2hFUHFFTzErTHk3S0RaM2dmVEZlaU8zOFl6RTAveEIzcnVPSW9lLzdvQVE9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.57/CCRemote_0.7.57_x64-setup.exe"
     }
   }
 }
