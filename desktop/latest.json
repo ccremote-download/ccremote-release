@@ -1,11 +1,11 @@
 {
-  "version": "0.7.58",
-  "notes": "Dọn code bên trong: hộp xác nhận, tin gợi ý gửi tiếp, chỗ đang đọc. Không đổi tính năng.",
-  "pub_date": "2026-12-12T11:45:43.085Z",
+  "version": "0.7.59",
+  "notes": "Bảo mật: app chỉ kết nối với dịch vụ nền chạy dưới chính tài khoản Windows của bạn, không bị tài khoản khác trên máy giả mạo.",
+  "pub_date": "2026-12-12T13:07:33.757Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEUwN2ZOTkhiaitZU2p2NkpLRU9jUjZzbUVqK2tacEtuSHNHaVA2eW9YZW1vR3RocTE5OWp5TldjdnBXMzNBeXF4RW5YZ2txc0I1dC9OSW1iNHFIRlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc1OTQyCWZpbGU6Q0NSZW1vdGVfMC43LjU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTgKWUZScG9BbnZEb29MRE5BT2R0cSszSkdOdzRSZzgvTml1YWh1Q2xRRUVxYjhOVDZaQzlrQzRyVE1KemFGK1ZFcWlDd1Y3ckJEWlljam0xeC9PNStKQ1E9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.58/CCRemote_0.7.58_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEJxSStzMGVuTnl2UmFGcjExbGxhd2ExazFvMGpXSHpXV21kc3VvNEFyb0RlVUl3WnFScjZhOFRIWnBYdlNzUW90R1BmR05GZkY2T2JtUnVJMS9KU1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgwODUzCWZpbGU6Q0NSZW1vdGVfMC43LjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTkKTFRVODUyNDQ2eElGc2MvMS9QandqeVgyeTh6empuOTJyb09FUW52U2NtV2dOT01mQVA4Tnh6OG5NTloxZjc2MkdnMzdrNzk1M1A5azZqL1hqTDVtREE9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.59/CCRemote_0.7.59_x64-setup.exe"
     }
   }
 }
