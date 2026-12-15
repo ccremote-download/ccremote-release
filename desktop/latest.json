@@ -1,11 +1,11 @@
 {
-  "version": "0.7.59",
-  "notes": "Bảo mật: app chỉ kết nối với dịch vụ nền chạy dưới chính tài khoản Windows của bạn, không bị tài khoản khác trên máy giả mạo.",
-  "pub_date": "2026-12-12T13:07:33.757Z",
+  "version": "0.7.60",
+  "notes": "Lưu thay đổi vào nhánh và bỏ thay đổi ngay trên thẻ \"Thay đổi trong thư mục\"; thẻ lệnh hiện \"Mã thoát N\" thay cho \"Lỗi\" khi lệnh chạy xong nhưng thoát khác 0, lệnh của Codex hiện đúng đoạn lệnh bên trong.",
+  "pub_date": "2026-12-15T12:19:52.028Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEJxSStzMGVuTnl2UmFGcjExbGxhd2ExazFvMGpXSHpXV21kc3VvNEFyb0RlVUl3WnFScjZhOFRIWnBYdlNzUW90R1BmR05GZkY2T2JtUnVJMS9KU1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgwODUzCWZpbGU6Q0NSZW1vdGVfMC43LjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNTkKTFRVODUyNDQ2eElGc2MvMS9QandqeVgyeTh6empuOTJyb09FUW52U2NtV2dOT01mQVA4Tnh6OG5NTloxZjc2MkdnMzdrNzk1M1A5azZqL1hqTDVtREE9PQo=",
-      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.59/CCRemote_0.7.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGgwTDZrRVc1WEJhWFBRSldDdk0wSHlJU2lEOFdoSFBUdk0xNGlpOTRSeVY2NjhHOERyQW9tbEdyeDduUi9qeW1Lc3FLZmtQdm02U0NlNUVIVHBxSHVhbE5ydkpxOWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM3MTkxCWZpbGU6Q0NSZW1vdGVfMC43LjYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNjAKMm5UWmlBcWV0dStMMzFITGF4eHZYbG9kN1FWQmlKUytsZStTN2dIN1MvQzhpSTFHU3NGWUU1QzlNYUdDWEF1c2t6UFBsa2NYT2pwRXkrWnpFVkk3Q1E9PQo=",
+      "url": "https://github.com/ccremote-download/ccremote-release/releases/download/desktop-v0.7.60/CCRemote_0.7.60_x64-setup.exe"
     }
   }
 }
